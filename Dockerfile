@@ -4,6 +4,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libreoffice \
     fonts-dejavu \
     fonts-liberation \
+    fonts-crosextra-carlito \
+    fonts-crosextra-caladea \
+    fonts-comic-neue \
     fonts-noto-core \
     fonts-hosny-amiri \
     fonts-sil-scheherazade \
@@ -17,4 +20,3 @@ RUN pip install --no-cache-dir python-telegram-bot pillow
 COPY bot.py .
 
 CMD ["python", "bot.py"]
-
